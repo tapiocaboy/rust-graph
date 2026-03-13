@@ -1,0 +1,105 @@
+{
+  "name": "rust-knowledge-graph",
+  "displayName": "Rust Knowledge Graph",
+  "description": "Generate and visualize knowledge graphs from Rust codebases",
+  "version": "0.0.1",
+  "publisher": "kalanamith",
+  "author": {
+    "name": "Kalanamith",
+    "email": "kalanamith@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kalanamith/rust-knowledge-graph"
+  },
+  "bugs": {
+    "url": "https://github.com/kalanamith/rust-knowledge-graph/issues"
+  },
+  "homepage": "https://github.com/kalanamith/rust-knowledge-graph#readme",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Visualization",
+    "Programming Languages"
+  ],
+  "keywords": [
+    "rust",
+    "knowledge-graph",
+    "visualization",
+    "code-analysis"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "rustKnowledgeGraph.show",
+        "title": "Show Rust Knowledge Graph"
+      },
+      {
+        "command": "rustKnowledgeGraph.refresh",
+        "title": "Refresh Rust Knowledge Graph"
+      }
+    ],
+    "configuration": {
+      "title": "Rust Knowledge Graph",
+      "properties": {
+        "rustKnowledgeGraph.excludePatterns": {
+          "type": "array",
+          "default": [
+            "**/target/**",
+            "**/node_modules/**"
+          ],
+          "description": "Glob patterns to exclude from analysis"
+        },
+        "rustKnowledgeGraph.autoRefresh": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically refresh the graph when Rust files are saved"
+        },
+        "rustKnowledgeGraph.nodeTypes": {
+          "type": "object",
+          "default": {
+            "struct": true,
+            "enum": true,
+            "trait": true,
+            "function": true,
+            "module": true,
+            "impl": true
+          },
+          "description": "Toggle visibility of different node types"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src --ext ts",
+    "test": "node ./out/test/runTest.js",
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "@types/vscode": "^1.85.0",
+    "@typescript-eslint/eslint-plugin": "^6.19.0",
+    "@typescript-eslint/parser": "^6.19.0",
+    "@vscode/test-electron": "^2.3.8",
+    "vsce": "2.11.0",
+    "eslint": "^8.56.0",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "vscode-languageclient": "^9.0.1"
+  },
+  "overrides": {
+    "cheerio": "1.0.0-rc.12",
+    "undici": "5.28.4"
+  }
+}
