@@ -2,9 +2,10 @@
 
 > Visualize your Rust codebase as an interactive knowledge graph. Understand complex relationships between structs, traits, functions, and modules at a glance.
 
-[![Build](https://github.com/kalanamith/rust-knowledge-graph/actions/workflows/build.yml/badge.svg)](https://github.com/kalanamith/rust-knowledge-graph/actions/workflows/build.yml)
-[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/kalanamith.rust-knowledge-graph)](https://marketplace.visualstudio.com/items?itemName=kalanamith.rust-knowledge-graph)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![Build Status](https://img.shields.io/github/actions/workflow/status/kalanamith/rust-knowledge-graph/build.yml?branch=main&label=build)
+![Tests](https://img.shields.io/github/actions/workflow/status/kalanamith/rust-knowledge-graph/build.yml?branch=main&label=tests)
+![Version](https://img.shields.io/github/package-json/v/kalanamith/rust-knowledge-graph)
+![License](https://img.shields.io/github/license/kalanamith/rust-knowledge-graph)
 
 ---
 
