@@ -2,7 +2,7 @@
   "name": "rust-knowledge-graph",
   "displayName": "Rust Knowledge Graph",
   "description": "Generate and visualize knowledge graphs from Rust codebases",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "publisher": "kalanamith",
   "author": {
     "name": "Kalanamith",
