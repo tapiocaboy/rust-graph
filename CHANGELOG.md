@@ -32,5 +32,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `rustKnowledgeGraph.autoRefresh` - Toggle auto-refresh on file save
 - `rustKnowledgeGraph.nodeTypes` - Toggle visibility per node type
 
-[Unreleased]: https://github.com/kalanamith/rust-knowledge-graph/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/kalanamith/rust-knowledge-graph/releases/tag/v0.1.0
+[Unreleased]: https://github.com/tapiocaboy/rust-graph/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/tapiocaboy/rust-graph/releases/tag/v0.1.0

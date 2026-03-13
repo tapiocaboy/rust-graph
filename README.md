@@ -2,9 +2,9 @@
 
 > Visualize your Rust codebase as an interactive knowledge graph. Understand complex relationships between structs, traits, functions, and modules at a glance.
 
-[![Build](https://github.com/kalanamith/rust-knowledge-graph/actions/workflows/build.yml/badge.svg)](https://github.com/kalanamith/rust-knowledge-graph/actions/workflows/build.yml)
-[![Tests](https://github.com/kalanamith/rust-knowledge-graph/actions/workflows/build.yml/badge.svg?event=push)](https://github.com/kalanamith/rust-knowledge-graph/actions/workflows/build.yml)
-[![Version](https://img.shields.io/github/package-json/v/kalanamith/rust-knowledge-graph?color=blue)](https://github.com/kalanamith/rust-knowledge-graph/releases)
+[![Build](https://github.com/tapiocaboy/rust-graph/actions/workflows/build.yml/badge.svg)](https://github.com/tapiocaboy/rust-graph/actions/workflows/build.yml)
+[![Tests](https://github.com/tapiocaboy/rust-graph/actions/workflows/build.yml/badge.svg)](https://github.com/tapiocaboy/rust-graph/actions/workflows/build.yml)
+[![Version](https://img.shields.io/github/package-json/v/tapiocaboy/rust-graph?color=blue)](https://github.com/tapiocaboy/rust-graph/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ---
@@ -203,6 +203,6 @@ Built with:
 
 ---
 
-**Found a bug?** [Open an issue](https://github.com/kalanamith/rust-knowledge-graph/issues)
+**Found a bug?** [Open an issue](https://github.com/tapiocaboy/rust-graph/issues)
 
-**Have an idea?** [Start a discussion](https://github.com/kalanamith/rust-knowledge-graph/discussions)
+**Have an idea?** [Start a discussion](https://github.com/tapiocaboy/rust-graph/discussions)
