@@ -183,32 +183,6 @@ npm run pretest
 npm test
 ```
 
-## Contributing
-
-Contributions are welcome! Here's how to get started:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Make your changes
-4. Run `npm run lint` and fix any issues
-5. Commit (`git commit -m 'Add amazing feature'`)
-6. Push (`git push origin feature/amazing-feature`)
-7. Open a Pull Request
-
-Please ensure your PR:
-- Passes all CI checks
-- Includes relevant tests (if applicable)
-- Updates documentation as needed
-
-## Roadmap
-
-- [ ] Clustering by module with expandable groups
-- [ ] Diff mode: highlight changes between commits
-- [ ] Cargo.toml dependency graph integration
-- [ ] Export to Mermaid/GraphViz format
-- [ ] Minimap for large graphs
-- [ ] Custom color themes
-
 ## Known Limitations
 
 - Requires rust-analyzer to be running and indexed

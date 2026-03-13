@@ -1,0 +1,7 @@
+{
+  "ui": "tdd",
+  "color": true,
+  "timeout": 10000,
+  "require": [],
+  "spec": "out/test/suite/**/*.test.js"
+}
